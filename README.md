@@ -45,4 +45,4 @@ streamlit run app.py
 - L'évaluation repose uniquement sur le RMSE.
 
 ## Auteure
-Naimatou SORE — [LinkedIn](https://www.linkedin.com/in/naimatou-sore)
+Naimatou SORE . [LinkedIn](https://www.linkedin.com/in/naimatou-sore)
