@@ -33,6 +33,15 @@ Le **SVD** est retenu et sauvegardé au format pickle (`modele_svd.pkl`).
 ## Technologies
 Python, Pandas, NumPy, Scikit-Surprise, Matplotlib, Streamlit, Google Colab
 
+## Structure du projet
+- `app.py` : application Streamlit (point d'entrée)
+- `recommendation.py`, `evaluation.py`, `dashboard.py`, `utils.py` : modules de l'application
+- `modele_svd.pkl` : modèle SVD entraîné
+- `data_final.csv` : dataset utilisé par l'application
+- `scripts/` : scripts de chargement, nettoyage, analyse exploratoire et comparaison des algorithmes
+- `assets/` : images utilisées par l'application
+- `AMAZON.pdf` : rapport du projet
+  
 ## Lancer le projet
 ```bash
 pip install -r requirements.txt
